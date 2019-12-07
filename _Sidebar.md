@@ -1,3 +1,5 @@
+# Contents
+
 ## Basic ChatScript for starters
 
 * [What is ChatScript?](OVERVIEWS-AND-TUTORIALS/What-is-ChatScript.md)
@@ -36,26 +38,26 @@
 
 ## Specialized ChatScript
 
-* ### Servers and Clients
+### Servers and Clients
 
- * [ChatScript ClientServer Manual](CLIENTS-AND-SERVERS/ChatScript-ClientServer-Manual.md)
- * [ChatScript External Communications](CLIENTS-AND-SERVERS/ChatScript-External-Communications.md)
- * [ChatScript Amazon Server](CLIENTS-AND-SERVERS/ChatScript-Amazon-Server.md)
+* [ChatScript ClientServer Manual](CLIENTS-AND-SERVERS/ChatScript-ClientServer-Manual.md)
+* [ChatScript External Communications](CLIENTS-AND-SERVERS/ChatScript-External-Communications.md)
+* [ChatScript Amazon Server](CLIENTS-AND-SERVERS/ChatScript-Amazon-Server.md)
 
-* ### Esoteric ChatScript
+### Esoteric ChatScript
 
- * [ChatScript Control Scripts](ESOTERIC-CHATSCRIPT/ChatScript-Control-Scripts.md)
- * [ChatScript Analytics](ESOTERIC-CHATSCRIPT/ChatScript-Analytics-Manual.md)
- * [ChatScript Document Reader](ESOTERIC-CHATSCRIPT/ChatScript-Document-Reader.md)
- * [ChatScript Javascript](ESOTERIC-CHATSCRIPT/ChatScript-Javascript.md)
- * [ChatScript Mongo](ESOTERIC-CHATSCRIPT/ChatScript-MongoDB.md)
- * [ChatScript Planning](ESOTERIC-CHATSCRIPT/ChatScript-Planning.md)
- * [ChatScript PosParser](ESOTERIC-CHATSCRIPT/ChatScript-PosParser.md)
- * [ChatScript PostgreSQL](ESOTERIC-CHATSCRIPT/ChatScript-PostgreSQL.md)
- * [ChatScript MySQL](ESOTERIC-CHATSCRIPT/ChatScript-MySQL.md)
- * [ChatScript Exotica](ESOTERIC-CHATSCRIPT/ChatScript-Exotica-Examples.md)
- * [ChatScript Foreign Languages](ESOTERIC-CHATSCRIPT/ChatScript-Foreign-Languages.md)
- * [ChatScript Engine](ESOTERIC-CHATSCRIPT/ChatScript-Engine.md)
+* [ChatScript Control Scripts](ESOTERIC-CHATSCRIPT/ChatScript-Control-Scripts.md)
+* [ChatScript Analytics](ESOTERIC-CHATSCRIPT/ChatScript-Analytics-Manual.md)
+* [ChatScript Document Reader](ESOTERIC-CHATSCRIPT/ChatScript-Document-Reader.md)
+* [ChatScript Javascript](ESOTERIC-CHATSCRIPT/ChatScript-Javascript.md)
+* [ChatScript Mongo](ESOTERIC-CHATSCRIPT/ChatScript-MongoDB.md)
+* [ChatScript Planning](ESOTERIC-CHATSCRIPT/ChatScript-Planning.md)
+* [ChatScript PosParser](ESOTERIC-CHATSCRIPT/ChatScript-PosParser.md)
+* [ChatScript PostgreSQL](ESOTERIC-CHATSCRIPT/ChatScript-PostgreSQL.md)
+* [ChatScript MySQL](ESOTERIC-CHATSCRIPT/ChatScript-MySQL.md)
+* [ChatScript Exotica](ESOTERIC-CHATSCRIPT/ChatScript-Exotica-Examples.md)
+* [ChatScript Foreign Languages](ESOTERIC-CHATSCRIPT/ChatScript-Foreign-Languages.md)
+* [ChatScript Engine](ESOTERIC-CHATSCRIPT/ChatScript-Engine.md)
 
 ## Papers in order
 
