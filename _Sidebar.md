@@ -3,7 +3,7 @@
 ## Basic ChatScript for starters
 
 * [什么是ChatScript?](ChatScript---ChatScript介绍)
-* [ChatScript Basic User Manual](ChatScript-Basic-User-Manual.md)
+* [ChatScript基本用户手册](ChatScript---基本用户手册)
 * [ChatScript Tutorial](OVERVIEWS-AND-TUTORIALS/ChatScript-Tutorial.md)
 * [ChatScript Memorization](ChatScript-Memorization.md)
 * [ChatScript Common Beginner Mistakes](ChatScript-Common-Beginner-Mistakes.md)
