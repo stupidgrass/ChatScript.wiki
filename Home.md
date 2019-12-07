@@ -8,7 +8,7 @@ Here is an overview.
 
 ## Basic ChatScript for starters
 
-* [What is ChatScript?](OVERVIEWS-AND-TUTORIALS/What-is-ChatScript.md)
+* [What is ChatScript?](blob/master/OVERVIEWS-AND-TUTORIALS/What-is-ChatScript.md)
 <br>Overview of the design goals and abilities of CS. Not necessary to read.
 
 * [ChatScript Basic User Manual](ChatScript-Basic-User-Manual.md)
