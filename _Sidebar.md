@@ -4,7 +4,7 @@
 
 * [什么是ChatScript?](ChatScript---ChatScript介绍)
 * [ChatScript基本用户手册](ChatScript---基本用户手册)
-* [ChatScript Tutorial](OVERVIEWS-AND-TUTORIALS/ChatScript-Tutorial.md)
+* [ChatScript 入门教程](ChatScript---入门教程（实现简单对话机器人）)
 * [ChatScript Memorization](ChatScript-Memorization.md)
 * [ChatScript Common Beginner Mistakes](ChatScript-Common-Beginner-Mistakes.md)
 
