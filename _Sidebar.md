@@ -1,4 +1,4 @@
-# Contents
+# [Contents](Home)
 
 ## Basic ChatScript for starters
 
